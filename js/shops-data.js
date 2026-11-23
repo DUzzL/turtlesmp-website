@@ -192,28 +192,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Lush Axolotl",
-    "owner": "ArSyb",
-    "type": "general",
-    "location": "95, -2",
-    "tags": ["nature"],
-    "items": [
-      "Azalea: 1D for 1 Stack",
-      "Azalea Leaves: 1D for 1 Stack",
-      "Big Dripleaf: 1D for 32",
-      "Blue Axolotl: 180 (20 Blocks)D for 1",
-      "Common Colour Axolotl: 1D for 1",
-      "Flowering Azalea: 1D for 1 Stack",
-      "Flowering Azalea Leaves: 1D for 1 Stack",
-      "Glow Berries: 1D for 2 Stacks",
-      "Glow Lichen: 2D for 1 Stack",
-      "Moss Block: 1D for 2 Stacks",
-      "Moss Carpet: 1D for 3 Stacks",
-      "Pale Moss Block: 1D for 2 Stacks",
-      "Pale Moss Carpet: 1D for 3 Stacks"
-    ]
-  },
-  {
     "name": "Pie_mont's Amethyst Shop",
     "owner": "Pie_mont",
     "type": "specialized",
@@ -887,28 +865,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Rad Rat Bulk Barter",
-    "owner": "Awoomenatee",
-    "type": "specialized",
-    "location": "-120, 160",
-    "tags": ["valuables","building-blocks","mob-drops"],
-    "items": [
-      "Blackstone: 3D for 1 Shulker",
-      "Crying Obsidian: 3D for 1 Shulker",
-      "Enderpearls: 5D for 1 Shulker",
-      "Fire Charge: 3D for 1 Shulker",
-      "Gold Blocks: 45D for 1 Shulker",
-      "Gold Ingots: 6D for 1 Shulker",
-      "Gravel: 2D for 1 Shulker",
-      "Leather: 7D for 1 Shulker",
-      "Obsidian: 4D for 1 Shulker",
-      "Quartz: 12D for 1 Shulker",
-      "Soul Sand: 3D for 1 Shulker",
-      "Spectral Arrow: 2D for 1 Shulker",
-      "String: 4D for 1 Shulker"
-    ]
-  },
-  {
     "name": "Rex’s Ranch",
     "owner": "MambasaurusRex",
     "type": "general",
@@ -1251,47 +1207,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Herbal Dialect",
-    "owner": "Herbal Dialect",
-    "type": "general",
-    "location": "-125, -125",
-    "tags": ["building-blocks","nature","mob-drops","decoration","valuables"],
-    "items": [
-      "Bee Head: 1D for 1",
-      "Block of Copper: 2D for 1 Stack",
-      "Bogged Head: 1D for 1",
-      "Calcite: 3D for 1 Stack",
-      "Coal Ore: 2D for 1 Stack",
-      "Copper Ore: 6D for 1 Stack",
-      "Cow Head: 1D for 1",
-      "Deepslate Coal Ore: 10D for 1",
-      "Deepslate Copper Ore: 2D for 8",
-      "Deepslate Diamond Ore: 3D for 1",
-      "Deepslate Gold Ore: 2D for 16",
-      "Deepslate Iron Ore: 2D for 16",
-      "Deepslate Lapis Ore: 2D for 8",
-      "Deepslate Redstone Ore: 2D for 16",
-      "Diorite: 1D for 1 Stack",
-      "Full Beehive (3 Bees): 1D for 1",
-      "Gold Ore: 2D for 8",
-      "Granite: 3D for 1 Stack",
-      "Honey Bottle: 1D for 32",
-      "Honeycomb: 1D for 1 Stack",
-      "Honeycomb Block: 3D for 1 Stack",
-      "Iron Ore: 3D for 32",
-      "Lapis Ore: 2D for 8",
-      "Phantom Head: 1D for 1",
-      "Phantom Membrane: 1D for 32",
-      "Salmon Head: 1D for 1",
-      "Small Dripleaf: 2D for 1",
-      "Spore Blossom: 3D for 1",
-      "Squid Head: 1D for 1",
-      "Stone/Dirt/Deepslate: 7D for 1 Shulker",
-      "Tropical Fish Head: 1D for 1",
-      "Tuff: 4D for 1 Stack"
-    ]
-  },
-  {
     "name": "Neki's Trail",
     "owner": "nekisamplayer",
     "type": "general",
@@ -1400,15 +1315,12 @@ window.SHOPS = [
       "Dark Prismarine: 2D for 1 Stack",
       "End Rods: 5D for 1 Stack",
       "End Stone: 2D for 1 Stack",
-      "Honey Blocks: 1D for 16",
       "Iron Blocks: 2D for 1 Stack",
       "Magma Blocks: 3D for 1 Stack",
-      "Packed Ice: 1D for 1 Stack",
       "Prismarine: 1D for 1 Stack",
       "Prismarine Bricks: 1D for 1 Stack",
       "Purpur Blocks: 2D for 1 Stack",
       "Quartz Blocks: 2D for 1 Stack",
-      "Redstone Blocks: 4D for 1 Stack",
       "Shroomlights: 2D for 1 Stack"
     ]
   },

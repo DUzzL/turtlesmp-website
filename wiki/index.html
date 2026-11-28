@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wiki · Turtle SMP</title>
+  <meta name="description" content="Look up in-game commands, server features and world information for Turtle SMP.">
+  <link rel="canonical" href="https://web.turtle-smp.com/wiki/">
+  <link rel="icon" href="../img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=16">
+  <script src="../js/theme.js"></script>
+  <noscript><style>@media(max-width:850px){.nav{display:flex}.nav-toggle{display:none}}</style></noscript>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><img src="../img/logo.webp" alt=""><span>Turtle SMP<small>Vanilla survival</small></span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../rules/">Rules</a>
+        <a class="nav-link active" href="./" aria-current="page">Wiki</a>
+        <a class="nav-link" href="../stats/">Statistics</a>
+        <a class="nav-link" href="../shops/">Shop District</a>
+        <a class="nav-link nav-donate" href="../donate/">Donate</a>
+        <a class="nav-link nav-map" href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap <span class="external-arrow" aria-hidden="true">↗</span></a>
+        <a class="nav-link nav-join discord-link" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <a class="btn btn-primary discord-link" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <h1>Turtle SMP Wiki</h1>
+    </div>
+    <div class="rules-layout">
+      <nav class="rules-index" aria-label="On this page">
+        <span class="rules-index-title">On this page</span>
+        <a href="#commands">Commands</a>
+        <a href="#group-chats">Group chats</a>
+        <a href="#server-features">Server features</a>
+        <a href="#server-info">Server info</a>
+      </nav>
+      <div class="rules-content">
+        <section class="rules-section" id="commands">
+          <h2>Commands</h2>
+          <dl class="wiki-reference">
+            <div>
+              <dt><code>/trigger if_invisible</code></dt>
+              <dd>Look at an item frame and run this command to make the frame invisible.</dd>
+            </div>
+            <div>
+              <dt><code>/phantomspawning false</code></dt>
+              <dd>Turn phantom spawning off for yourself.</dd>
+            </div>
+            <div>
+              <dt><code>/phantomspawning true</code></dt>
+              <dd>Turn phantom spawning back on for yourself.</dd>
+            </div>
+            <div>
+              <dt><code>/sit</code></dt>
+              <dd>Sit down where you are.</dd>
+            </div>
+            <div>
+              <dt><code>/crawl</code></dt>
+              <dd>Enter a crawling position.</dd>
+            </div>
+            <div>
+              <dt><code>/veto sleep</code></dt>
+              <dd>Vote to keep the current or next night when sleep vetoes are enabled.</dd>
+            </div>
+            <div>
+              <dt><code>/veto sleep cancel</code></dt>
+              <dd>Withdraw your sleep veto.</dd>
+            </div>
+            <div>
+              <dt><code>/veto sleep list</code></dt>
+              <dd>See who has an active veto and the current sleep requirement.</dd>
+            </div>
+            <div>
+              <dt><code>/ledger inspect</code> or <code>/lg i</code></dt>
+              <dd>Toggle Ledger's inspection mode. Left-click a block to see its logged history. Right-click a face to inspect the adjacent block on that side. If you find something suspicious, contact staff and avoid confronting other players directly. <a href="https://github.com/QuiltServerTools/Ledger/blob/master/docs/commands/inspect.md">Ledger inspect documentation</a></dd>
+            </div>
+            <div>
+              <dt><code>/servercore status</code></dt>
+              <dd>See the server's current view distance and simulation distance.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="rules-section" id="group-chats">
+          <h2>Group chats</h2>
+          <p>GroupChat works with the vanilla client. Use <code>/gc</code> or <code>/groupchat</code> in Minecraft chat.</p>
+          <dl class="wiki-reference">
+            <div>
+              <dt><code>/gc create &lt;name&gt;</code></dt>
+              <dd>Create a group and become its owner.</dd>
+            </div>
+            <div>
+              <dt><code>/gc invite &lt;group&gt; &lt;player&gt;</code></dt>
+              <dd>Invite a player to a group you own or co-own.</dd>
+            </div>
+            <div>
+              <dt><code>/gc accept &lt;group&gt;</code></dt>
+              <dd>Accept an invitation. You can also click Accept in the chat message.</dd>
+            </div>
+            <div>
+              <dt><code>/gc &lt;group&gt; &lt;message&gt;</code></dt>
+              <dd>Send a message to the group's online members.</dd>
+            </div>
+            <div>
+              <dt><code>/gc list</code></dt>
+              <dd>See your groups and pending invitations.</dd>
+            </div>
+          </dl>
+          <a href="https://github.com/DUzzL/Groupchats#commands">See all GroupChat commands</a>
+        </section>
+
+        <section class="rules-section" id="server-features">
+          <h2>Server features</h2>
+          <dl class="wiki-reference">
+            <div>
+              <dt>Multiplayer sleep</dt>
+              <dd>AdaptiveSleepy can raise the sleep requirement during an Overworld thunderstorm or an active sleep veto. If both conditions apply, the higher setting wins. Vetoes expire the next morning. <a href="https://github.com/DUzzL/AdaptiveSleepy">AdaptiveSleepy documentation</a></dd>
+            </div>
+            <div>
+              <dt>Dynamic view and simulation distance</dt>
+              <dd>ServerCore adjusts both distances based on server performance. View distance controls how far away the server sends chunks. Simulation distance controls how far away it runs gameplay updates. <a href="https://github.com/Wesley1808/ServerCore#commands">ServerCore documentation</a></dd>
+            </div>
+            <div>
+              <dt>AFK display</dt>
+              <dd>Your name turns grey after five minutes of inactivity. The number in the tab list counts active minutes played.</dd>
+            </div>
+            <div>
+              <dt>Fire tick</dt>
+              <dd>Fire tick is off, so fire stays where it was lit and keeps burning until a player puts it out.</dd>
+            </div>
+            <div>
+              <dt>Don't melt my snowy builds!</dt>
+              <dd>Protects snow around builds from melting near light sources. The mod runs on the server and works with the vanilla client. <a href="https://modrinth.com/mod/dmmsb">Snow protection documentation</a></dd>
+            </div>
+            <div>
+              <dt>Syncmatica</dt>
+              <dd>Share Litematica schematics and their placements with other players. To use it, install Syncmatica, Litematica, MaLiLib and Fabric API on your Fabric client. Browse shared placements in the Litematica menu and open them in the matching dimension. <a href="https://modrinth.com/mod/syncmatica">Syncmatica documentation</a></dd>
+            </div>
+            <div>
+              <dt>Voice chat</dt>
+              <dd>Install the optional <a href="https://modrinth.com/plugin/simple-voice-chat">Simple Voice Chat</a> mod to talk to other players in-game.</dd>
+            </div>
+          </dl>
+          <a href="../rules/#datapacks-mods">See the list of datapacks and supported mods</a>
+        </section>
+
+        <section class="rules-section" id="server-info">
+          <h2>Server info</h2>
+          <dl class="wiki-reference">
+            <div>
+              <dt>Java Edition address</dt>
+              <dd><code>turtle-smp.com</code></dd>
+            </div>
+            <div>
+              <dt>Nether hub</dt>
+              <dd><code>X 0, Y 115, Z 0</code></dd>
+            </div>
+            <div>
+              <dt>World seed</dt>
+              <dd><code>-5511857538949116865</code></dd>
+            </div>
+            <div>
+              <dt>World map</dt>
+              <dd><a href="https://map.turtle-smp.com">Open Bluemap</a></dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><p>Not affiliated with Mojang AB or Microsoft.</p></div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../rules/">Rules</a>
+        <a href="./" aria-current="page">Wiki</a>
+        <a href="../stats/">Statistics</a>
+        <a href="../shops/">Shop District</a>
+        <a href="../donate/">Donate</a>
+        <a href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap <span class="external-arrow" aria-hidden="true">↗</span></a>
+        <a href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener" class="discord-link">Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/nav.js"></script>
+</body>
+</html>

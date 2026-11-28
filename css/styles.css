@@ -90,7 +90,67 @@ button:disabled{opacity:.5;cursor:not-allowed}
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 560px) {
+.wiki-main .section-head .lede {
+  margin: 12px 0 0;
+}
+
+.wiki-main .rules-index {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.wiki-main .rules-index a[aria-current="location"] {
+  background: var(--surface-2);
+}
+
+.wiki-main .rules-section,
+.wiki-reference dt[id] {
+  scroll-margin-top: 24px;
+}
+
+.wiki-main .mods-grid,
+.wiki-server-grid {
+  gap: 12px;
+}
+
+.wiki-main .mods-grid li,
+.wiki-server-grid > div {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.wiki-main .mods-grid span {
+  margin-top: 4px;
+}
+
+.wiki-mod-policy {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.wiki-server-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  margin: 0;
+}
+
+.wiki-server-grid dt {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.wiki-server-grid dd {
+  margin: 6px 0 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
   .wiki-reference > div {
     grid-template-columns: minmax(0, 1fr);
   }

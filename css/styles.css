@@ -94,17 +94,6 @@ button:disabled{opacity:.5;cursor:not-allowed}
   margin: 12px 0 0;
 }
 
-.wiki-main .rules-index {
-  padding: 16px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
-}
-
-.wiki-main .rules-index a[aria-current="location"] {
-  background: var(--surface-2);
-}
-
 .wiki-main .rules-section,
 .wiki-reference dt[id] {
   scroll-margin-top: 24px;

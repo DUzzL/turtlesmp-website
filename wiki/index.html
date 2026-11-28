@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=17">
+  <link rel="stylesheet" href="../css/styles.css?v=18">
   <script src="../js/theme.js"></script>
   <noscript><style>@media(max-width:850px){.nav{display:flex}.nav-toggle{display:none}}</style></noscript>
 </head>
@@ -48,6 +48,7 @@
         <a href="#group-chats">Group chats</a>
         <a href="#server-features">Server features</a>
         <a href="#datapacks-mods">Datapacks &amp; Mods</a>
+        <a href="#mod-rules">Mod rules</a>
         <a href="#server-info">Server info</a>
       </nav>
       <div class="rules-content">
@@ -184,7 +185,62 @@
             <li><strong>Servux</strong><span>Lets players use MiniHUD features.</span></li>
             <li><strong><a href="#fsit">Fsit</a></strong><span>Sit and crawl with commands.</span></li>
           </ul>
-          <a class="wiki-mod-policy" href="https://docs.google.com/spreadsheets/d/1FR8v4QDxXymTAvrW_zDV4--UFqGR2DoRTob9UkEi96o/edit?gid=0#gid=0" target="_blank" rel="noopener">Allowed and disallowed mods <span class="external-arrow" aria-hidden="true">↗</span></a>
+          <a class="wiki-mod-policy" href="#mod-rules">See which client mods are allowed</a>
+        </section>
+
+        <section class="rules-section" id="mod-rules">
+          <h2>Mod rules</h2>
+
+          <div class="wiki-mod-group">
+            <h3>Recommended</h3>
+            <ul>
+              <li>Simple Voice Chat</li>
+              <li>Armor Poser</li>
+              <li>Vivecraft</li>
+            </ul>
+          </div>
+
+          <div class="wiki-mod-group">
+            <h3>Allowed</h3>
+            <ul>
+              <li>Performance mods such as Sodium and OptiFine</li>
+              <li>Mods related to these performance mods</li>
+              <li>Fullbright and zoom mods</li>
+              <li>Map and minimap mods</li>
+              <li>Freecam. Never use it to scan caves for diamonds.</li>
+              <li>Autoclickers</li>
+              <li>Tweakeroo. Never use it to lag the server.</li>
+              <li>MiniHUD. The server supports it.</li>
+              <li>Macros</li>
+              <li>Distant Horizons. Server-side support would require too much storage.</li>
+              <li>Litematica features that still require you to click to place each block</li>
+            </ul>
+          </div>
+
+          <div class="wiki-mod-group wiki-mod-group-restricted">
+            <h3>Prohibited</h3>
+            <ul>
+              <li>Hacked clients</li>
+              <li>Mods like Baritone</li>
+              <li>X-ray mods or texture packs</li>
+              <li>Litematica Printer</li>
+              <li>Auto Reconnect mods without the required kick and ban exclusions below</li>
+              <li>Using Tweakeroo to speed up mining</li>
+            </ul>
+            <h4>Required Auto Reconnect settings</h4>
+            <p>In <strong>Conditions</strong>, set the type to <strong>Negative</strong> and add both keys to prevent automatic reconnects after kicks and bans.</p>
+            <ul>
+              <li><code>multiplayer.disconnect.kicked</code></li>
+              <li><code>multiplayer.disconnect.banned</code></li>
+            </ul>
+            <details class="wiki-mod-screenshot">
+              <summary>Show settings screenshot</summary>
+              <a href="../img/auto-reconnect-settings.png"><img src="../img/auto-reconnect-settings.png" width="2048" height="1151" loading="lazy" alt="Auto Reconnect Conditions screen with Negative type and the kicked and banned condition keys."></a>
+            </details>
+          </div>
+
+          <p>Unsure whether a mod is allowed? Ask an admin directly or open a ticket on Discord. Trying to bypass these rules will get you banned.</p>
+          <p class="lede">Rules may change. The <a href="https://docs.google.com/spreadsheets/d/1FR8v4QDxXymTAvrW_zDV4--UFqGR2DoRTob9UkEi96o/edit?gid=0#gid=0" target="_blank" rel="noopener">original spreadsheet</a> was last updated on <time datetime="2026-07-15">15 July 2026</time>.</p>
         </section>
 
         <section class="rules-section" id="server-info">

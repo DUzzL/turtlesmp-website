@@ -133,6 +133,49 @@ button:disabled{opacity:.5;cursor:not-allowed}
   font-weight: 600;
 }
 
+.wiki-mod-group {
+  margin-bottom: 16px;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.wiki-mod-group h3 {
+  margin: 0;
+  color: var(--accent);
+}
+
+.wiki-mod-group-restricted h3 {
+  color: var(--red);
+}
+
+.wiki-mod-group li + li {
+  margin-top: 6px;
+}
+
+.wiki-mod-group h4 {
+  margin: 24px 0 6px;
+}
+
+.wiki-mod-group code {
+  overflow-wrap: anywhere;
+}
+
+.wiki-mod-screenshot summary {
+  padding: 8px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.wiki-mod-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 8px;
+  border-radius: var(--radius);
+}
+
 .wiki-server-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));

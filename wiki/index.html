@@ -46,6 +46,7 @@
         <a href="#commands">Commands</a>
         <a href="#group-chats">Group chats</a>
         <a href="#server-features">Server features</a>
+        <a href="#datapacks-mods">Datapacks &amp; Mods</a>
         <a href="#server-info">Server info</a>
       </nav>
       <div class="rules-content">
@@ -53,11 +54,11 @@
           <h2>Commands</h2>
           <dl class="wiki-reference">
             <div>
-              <dt><code>/trigger if_invisible</code></dt>
+              <dt id="invisible-item-frames"><code>/trigger if_invisible</code></dt>
               <dd>Look at an item frame and run this command to make the frame invisible.</dd>
             </div>
             <div>
-              <dt><code>/phantomspawning false</code></dt>
+              <dt id="phantom-toggle"><code>/phantomspawning false</code></dt>
               <dd>Turn phantom spawning off for yourself.</dd>
             </div>
             <div>
@@ -65,7 +66,7 @@
               <dd>Turn phantom spawning back on for yourself.</dd>
             </div>
             <div>
-              <dt><code>/sit</code></dt>
+              <dt id="fsit"><code>/sit</code></dt>
               <dd>Sit down where you are.</dd>
             </div>
             <div>
@@ -135,8 +136,8 @@
               <dd>ServerCore adjusts both distances based on server performance. View distance controls how far away the server sends chunks. Simulation distance controls how far away it runs gameplay updates. <a href="https://github.com/Wesley1808/ServerCore#commands">ServerCore documentation</a></dd>
             </div>
             <div>
-              <dt>AFK display</dt>
-              <dd>Your name turns grey after five minutes of inactivity. The number in the tab list counts active minutes played.</dd>
+              <dt id="afk-display">AFK display</dt>
+              <dd>Your name turns grey after five minutes of inactivity. The number in the tab list counts active minutes played and excludes AFK time.</dd>
             </div>
             <div>
               <dt>Fire tick</dt>
@@ -151,11 +152,38 @@
               <dd>Share Litematica schematics and their placements with other players. To use it, install Syncmatica, Litematica, MaLiLib and Fabric API on your Fabric client. Browse shared placements in the Litematica menu and open them in the matching dimension. <a href="https://modrinth.com/mod/syncmatica">Syncmatica documentation</a></dd>
             </div>
             <div>
-              <dt>Voice chat</dt>
+              <dt id="voice-chat">Voice chat</dt>
               <dd>Install the optional <a href="https://modrinth.com/plugin/simple-voice-chat">Simple Voice Chat</a> mod to talk to other players in-game.</dd>
             </div>
           </dl>
-          <a href="../rules/#datapacks-mods">See the list of datapacks and supported mods</a>
+        </section>
+
+        <section class="rules-section" id="datapacks-mods">
+          <h2>Datapacks &amp; Mods</h2>
+          <p class="lede">Turtle SMP runs on Fabric and supports the vanilla client. The server uses datapacks and mods to improve gameplay and performance.</p>
+
+          <h3>Vanilla Tweaks</h3>
+          <ul class="mods-grid">
+            <li><strong><a href="#afk-display">AFK Display</a></strong></li>
+            <li><strong>Anti Enderman Grief</strong><span>Endermen can't pick up blocks.</span></li>
+            <li><strong>Anti Ender Dragon Grief</strong><span>Ender dragons won't destroy blocks.</span></li>
+            <li><strong>Customizable Armor Statues</strong></li>
+            <li><strong>Mini Blocks</strong><span>Get mini versions of blocks.</span></li>
+            <li><strong>More Mob Heads</strong><span>Mobs have a chance to drop their heads.</span></li>
+            <li><strong>Player Head Drops</strong><span>Players drop their heads when killed by another player.</span></li>
+            <li><strong>Silence Mobs</strong><span>Name a mob <code>silence_me</code> with a name tag to silence it.</span></li>
+            <li><strong><a href="#invisible-item-frames">Invisible Item Frames</a></strong></li>
+            <li><strong><a href="#phantom-toggle">Phantom Toggle</a></strong><span>Works with the vanilla client.</span></li>
+          </ul>
+
+          <h3 class="h3-spaced">Server-supported mods</h3>
+          <ul class="mods-grid">
+            <li><strong><a href="#voice-chat">Simple Voice Chat</a></strong></li>
+            <li><strong>Armor-Poser</strong><span>More efficient client-side alternative to Armor Statues.</span></li>
+            <li><strong>Servux</strong><span>Lets players use MiniHUD features.</span></li>
+            <li><strong><a href="#fsit">Fsit</a></strong><span>Sit and crawl with commands.</span></li>
+          </ul>
+          <p class="lede"><a href="https://docs.google.com/spreadsheets/d/1FR8v4QDxXymTAvrW_zDV4--UFqGR2DoRTob9UkEi96o/edit?gid=0#gid=0" target="_blank" rel="noopener">See the list of allowed and disallowed mods</a>.</p>
         </section>
 
         <section class="rules-section" id="server-info">
@@ -168,6 +196,10 @@
             <div>
               <dt>Nether hub</dt>
               <dd><code>X 0, Y 115, Z 0</code></dd>
+            </div>
+            <div>
+              <dt>Server restarts</dt>
+              <dd>Daily</dd>
             </div>
             <div>
               <dt>World seed</dt>

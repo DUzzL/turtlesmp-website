@@ -469,7 +469,7 @@ window.SHOPS = [
     "tags": ["mob-drops","building-blocks","enchanting","valuables","food","redstone"],
     "items": [
       "Coal Blocks: 1D for 1 Stack",
-      "Diamonds: 1 Ancient Debris for 16",
+      "Diamonds: 1 Ancient Debris for 12",
       "Obsidian: 4D for 1 Shulker",
       "Slime: 56D for 1 Shulker",
       "String: 4D for 1 Shulker",
@@ -1559,12 +1559,17 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Ray's Pride Banners",
+    "name": "Ray's Honey",
     "owner": "milkywonderhoy",
     "type": "specialized",
-    "location": "29, 6",
-    "tags": ["decoration"],
+    "location": "25, -82",
+    "tags": ["food","nature","building-blocks","decoration"],
     "items": [
+      "Honeycomb: 1D for 32",
+      "Honeycomb Block: 4D for 1 Stack",
+      "Honey Bottle: 1D for 16",
+      "Full Beehive (3 Bees): 2D for 1",
+      "Honey Block: 2D for 32",
       "Lesbian Banner: 1D for 1",
       "Nonbinary Banner: 1D for 1",
       "MLM Banner: 1D for 1",
@@ -1577,20 +1582,6 @@ window.SHOPS = [
       "Transgender Banner: 1D for 1",
       "Transfem Banner: 1D for 1",
       "Transmasc Banner: 1D for 1"
-    ]
-  },
-  {
-    "name": "Ray's Honey",
-    "owner": "milkywonderhoy",
-    "type": "specialized",
-    "location": "25, -82",
-    "tags": ["food","nature","building-blocks"],
-    "items": [
-      "Honeycomb: 1D for 32",
-      "Honeycomb Block: 4D for 1 Stack",
-      "Honey Bottle: 1D for 16",
-      "Full Beehive (3 Bees): 2D for 1",
-      "Honey Block: 2D for 32"
     ]
   },
   {
@@ -1636,6 +1627,7 @@ window.SHOPS = [
     ],
     "items": [
       "Breeze Rods: 6D for 1 Stack",
+      "Breeze Rods: 126D (14 Diamond Blocks) for 1 Shulker",
       "Ominous Trial Key: 5D for 1",
       "Ominous Trial Key: 108D for 27"
     ]
@@ -1681,6 +1673,29 @@ window.SHOPS = [
       "Custom Banner Kit (6 Dyes and 1 Banner): 2D for 1",
       "Plain Banners: 1D for 1",
       "Banner Patterns: Free to use"
+    ]
+  },
+  {
+    "name": "Cave shop",
+    "owner": "zabac4",
+    "type": "specialized",
+    "location": "-170, 170",
+    "tags": [
+      "building-blocks",
+      "decoration"
+    ],
+    "items": [
+      "Yellow Terracotta: 2D for 1 Stack",
+      "Brown Terracotta: 2D for 1 Stack",
+      "Orange Terracotta: 2D for 1 Stack",
+      "Red Terracotta: 2D for 1 Stack",
+      "Terracotta: 2D for 1 Stack",
+      "Clay Block: 1D for 1 Stack",
+      "Mud: 1D for 2 Stacks",
+      "Brick: 1D for 2 Stacks",
+      "Stone: 1D for 3 Stacks",
+      "Dirt: 1D for 6 Stacks",
+      "Grass Block: 1D for 6 Stacks"
     ]
   }
 ];

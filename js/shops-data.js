@@ -469,7 +469,7 @@ window.SHOPS = [
     "tags": ["mob-drops","building-blocks","enchanting","valuables","food","redstone"],
     "items": [
       "Coal Blocks: 1D for 1 Stack",
-      "Diamonds: 1 Ancient Debris for 12",
+      "Diamonds: 1 Ancient Debris for 16",
       "Obsidian: 4D for 1 Shulker",
       "Slime: 56D for 1 Shulker",
       "String: 4D for 1 Shulker",

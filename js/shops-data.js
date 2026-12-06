@@ -137,25 +137,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Iron Anvil",
-    "owner": "ArSyb",
-    "type": "general",
-    "location": "-8, -59",
-    "tags": ["building-blocks","redstone","decoration"],
-    "items": [
-      "Anvils: 1D for 4",
-      "Hoppers: 1D for 8",
-      "Iron Blocks: 6D for 1 Stack",
-      "Iron Blocks: 3D for 32",
-      "Iron Chains: 1D for 32",
-      "Iron Bars: 1D for 1 Stack",
-      "Piston: 1D for 16",
-      "Sticky Piston: 1D for 8",
-      "Lanterns: 2D for 1 Stack",
-      "Soul Lanterns: 2D for 1 Stack"
-    ]
-  },
-  {
     "name": "LinkSaga's Redstone Shop",
     "owner": "LinkSaga",
     "type": "specialized",
@@ -1553,9 +1534,9 @@ window.SHOPS = [
     "location": "22, 6",
     "tags": ["valuables"],
     "items": [
-      "Ancient Debris: 12D for 1",
-      "Ancient Debris: 243D for 27 (27 Diamond Blocks, in 1 Shulker)",
-      "Netherite Ingot: 40D for 1"
+      "Ancient Debris: 8D for 1",
+      "Ancient Debris: 207D for 27 (23 Diamond Blocks, in 1 Shulker)",
+      "Netherite Ingot: 32D for 1"
     ]
   },
   {
@@ -1696,6 +1677,32 @@ window.SHOPS = [
       "Stone: 1D for 3 Stacks",
       "Dirt: 1D for 6 Stacks",
       "Grass Block: 1D for 6 Stacks"
+    ]
+  },
+  {
+    "name": "DISCS!",
+    "owner": "Kale_Chill01",
+    "type": "specialized",
+    "location": "65, 35",
+    "tags": ["decoration", "valuables"],
+    "items": [
+      "Music Disc Cat: 1D for 1",
+      "Music Disc 13: 1D for 1",
+      "Music Disc 11: 2D for 1",
+      "Music Disc Wait: 5D for 1",
+      "Music Disc Mellohi: 10D for 1",
+      "Music Disc Ward: 5D for 1",
+      "Music Disc Stal: 5D for 1",
+      "Music Disc Chirp: 5D for 1",
+      "Music Disc Strad: 5D for 1",
+      "Music Disc Blocks: 5D for 1",
+      "Music Disc Mall: 5D for 1",
+      "Music Disc Far: 5D for 1",
+      "Music Disc Bounce: 16D for 1",
+      "Music Disc Tears: 16D for 1",
+      "Music Disc Creator (Music Box): 20D for 1",
+      "Music Disc Creator: 32D for 1",
+      "Music Disc Precipice: 20D for 1"
     ]
   }
 ];

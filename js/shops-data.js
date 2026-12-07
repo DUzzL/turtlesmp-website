@@ -505,18 +505,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "LifelessRomantic’s Ethically Acquired Bones",
-    "owner": "LifelessRomantic, Ender Shepherd",
-    "type": "specialized",
-    "location": "-172, -17",
-    "tags": ["mob-drops","building-blocks"],
-    "items": [
-      "Bones: 1D for 1 Stack",
-      "Bone Blocks: 2D for 1 Stack",
-      "Bone Meal: 1D for 3 Stacks"
-    ]
-  },
-  {
     "name": "Pinkie's Pink Cherry Tree",
     "owner": "PinkietheNinja",
     "type": "general",
@@ -1231,19 +1219,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Crumbs Deluxe",
-    "owner": "Dooks_15",
-    "type": "specialized",
-    "location": "-168, -75",
-    "tags": ["food"],
-    "items": [
-      "Bread: 0D for 1 Stack",
-      "Cake: 0D for 1",
-      "Cookies: 0D for 1 Stack",
-      "Pumpkin Pie: 0D for 1 Stack"
-    ]
-  },
-  {
     "name": "Angel's Inferno",
     "owner": "Angelshard",
     "type": "general",
@@ -1320,7 +1295,7 @@ window.SHOPS = [
   },
   {
     "name": "kat food",
-    "owner": "katburger",
+    "owner": "fatkittygirl",
     "type": "specialized",
     "location": "-55, 25",
     "tags": ["food"],
@@ -1386,28 +1361,6 @@ window.SHOPS = [
     ]
   },
   {
-    "name": "Mossy & Messy",
-    "owner": "Baaxton",
-    "type": "specialized",
-    "location": "-68, 154",
-    "tags": ["building-blocks","nature","decoration"],
-    "items": [
-      "Azalea: 1D for 1 Stack",
-      "Crimson Root: 1D for 1 Stack",
-      "Flowering Azalea: 1D for 1 Stack",
-      "Hanging Root: 2D for 1 Stack",
-      "Hay Bale: 6D for 1 Stack",
-      "Kelp Block: 6D for 1 Stack",
-      "Moss: 1D for 1 Stack",
-      "Moss Carpet: 1D for 1 Stack",
-      "Mossy Cobblestone: 1D for 1 Stack",
-      "Mossy Stone Brick: 1D for 1 Stack",
-      "Pale Moss: 1D for 1 Stack",
-      "Pale Moss Carpet: 1D for 1 Stack",
-      "Warped Root: 1D for 1 Stack"
-    ]
-  },
-  {
     "name": "Vinyl Shop",
     "owner": "Baaxton",
     "type": "specialized",
@@ -1426,31 +1379,6 @@ window.SHOPS = [
       "Music Disc Strad: 5D for 1",
       "Music Disc Wait: 5D for 1",
       "Music Disc Ward: 5D for 1"
-    ]
-  },
-  {
-    "name": "Bamboo Barn",
-    "owner": "JMDnix",
-    "type": "specialized",
-    "location": "-43, 6",
-    "tags": ["wood","building-blocks","nature"],
-    "items": [
-      "Bamboo Blocks: 36D for 1 Shulker",
-      "Bamboo Mosaic: 18D for 1 Shulker",
-      "Bamboo Planks: 18D for 1 Shulker",
-      "Bamboo Shoots: 4D for 1 Shulker",
-      "Scaffolding: 20D for 1 Shulker"
-    ]
-  },
-  {
-    "name": "badoinkaz' bazaar",
-    "owner": "badoinkaz",
-    "type": "specialized",
-    "location": "211.05, -11.08",
-    "tags": ["valuables","enchanting"],
-    "items": [
-      "Netherite Ingot: 40D for 1",
-      "Netherite Upgrade Copy: 3D for 1"
     ]
   },
   {
@@ -1690,7 +1618,7 @@ window.SHOPS = [
       "Music Disc 13: 1D for 1",
       "Music Disc 11: 2D for 1",
       "Music Disc Wait: 5D for 1",
-      "Music Disc Mellohi: 10D for 1",
+      "Music Disc Mellohi: 5D for 1",
       "Music Disc Ward: 5D for 1",
       "Music Disc Stal: 5D for 1",
       "Music Disc Chirp: 5D for 1",

@@ -236,14 +236,15 @@ window.SHOPS = [
   {
     "name": "PPG Shop",
     "owner": "PPG",
-    "type": "general",
+    "type": "specialized",
     "location": "-10, 120",
-    "tags": ["food","wood","valuables","travel","enchanting"],
+    "tags": ["valuables","enchanting"],
     "items": [
-      "Turtle Scute: 15D for 5",
       "Beacon: 9D for 1",
-      "Mending: 2D for 1",
-      "Unbreaking III: 2D for 1"
+      "Wind Burst I: 64D for 1",
+      "Heavy Core: 50D for 1",
+      "Swift Sneak III: 32D for 1",
+      "Enchanted Golden Apple: 16D for 1"
     ]
   },
   {
@@ -738,12 +739,11 @@ window.SHOPS = [
     "location": "-62, -54",
     "tags": ["building-blocks","valuables"],
     "items": [
-      "Ancient Debris: 16D for 1",
       "Coal Ore: 2D for 1 Stack",
       "Copper Ore: 4D for 32",
       "Deepslate Copper Ore: 2D for 16",
       "Deepslate Emerald Ore: 450D for 1",
-      "Deepslate Gold Ore: 2D for 16",
+      "Deepslate Gold Ore: 4D for 16",
       "Deepslate Iron Ore: 2D for 16",
       "Deepslate Lapis Ore: 2D for 32",
       "Deepslate Redstone Ore: 1D for 32",
@@ -754,7 +754,9 @@ window.SHOPS = [
       "Lapis Ore: 4D for 32",
       "Nether Gold Ore: 2D for 16",
       "Nether Quartz Ore: 3D for 32",
-      "Redstone Ore: 6D for 32"
+      "Redstone Ore: 6D for 32",
+      "BUYING: Gold Ore: 2D for 16",
+      "BUYING: Deepslate Gold Ore: 2D for 16"
     ]
   },
   {

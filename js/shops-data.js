@@ -409,6 +409,8 @@ window.SHOPS = [
 			"Swift Sneak III: 16D for 1",
 			"Music Disc - Otherside: 16D for 1",
 			"Cooked Chicken: 1D for 9 Stacks",
+			"Brittle Ice: 1D for 9 Stacks",
+			"Soulshade: 4D for 1",
 			"Rails (All Types): 1D for 1 Shulker",
 		],
 	},

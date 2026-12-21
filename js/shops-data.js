@@ -519,7 +519,7 @@ window.SHOPS = [
 			"Cherry Saplings: 2D for 16",
 			"Birch Saplings: 2D for 16",
 			"Spruce Saplings: 2D for 16",
-			"Mangrove Propagules: 2D for 16",
+			"Mangrove Propagules: 2D for 64",
 			"Jungle Saplings: 6D for 8",
 			"Poplar Saplings: 2D for 16",
 			"Dirt: 1D for 4 Stacks",
@@ -1387,5 +1387,13 @@ window.SHOPS = [
 			"Music Disc Creator: 32D for 1",
 			"Music Disc Precipice: 20D for 1",
 		],
+	},
+	{
+		name: "Snazzy Concrete Co",
+		owner: "Here_is_Snazzy",
+		type: "specialized",
+		location: "193, 7",
+		tags: ["building-blocks"],
+		items: ["Every color: 2D for 1 stack"],
 	},
 ];

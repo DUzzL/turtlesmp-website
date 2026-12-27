@@ -305,7 +305,139 @@ window.TURTLE_GALLERY = [
   {
     "src": "img/gallery/061.webp",
     "alt": "Four players in armor standing together in a tunnel above lava",
-    "credit": "Shared by the Turtle SMP community",
+    "credit": "Shared by Luna_the_great",
     "source": "image.png"
+  },
+  {
+    "src": "img/gallery/062.webp",
+    "alt": "A stone gate with twin towers beside blooming cherry trees",
+    "credit": "Shared by MrBlubbii",
+    "source": "MrBlubbii.png"
+  },
+  {
+    "src": "img/gallery/063.webp",
+    "alt": "A huge white winged dragon statue coiled above a lake",
+    "credit": "Shared by Kaiser_NI",
+    "source": "Kaiser_NI.png"
+  },
+  {
+    "src": "img/gallery/064.webp",
+    "alt": "A player behind a glass window with a sign reading luxury lounge, give me money",
+    "credit": "Shared by Prius___",
+    "source": "Prius___.png"
+  },
+  {
+    "src": "img/gallery/065.webp",
+    "alt": "Two players watching fireworks above a town at dusk",
+    "credit": "Shared by MysticScarab660",
+    "source": "MysticScarab660.png"
+  },
+  {
+    "src": "img/gallery/066.webp",
+    "alt": "A massive excavated pit with slime block machines in a badlands landscape",
+    "credit": "Shared by BlueMikko",
+    "source": "BlueMikko.png"
+  },
+  {
+    "src": "img/gallery/067.webp",
+    "alt": "A player crouching next to a block of TNT on a glass surface",
+    "credit": "Shared by E2B2",
+    "source": "E2B2.png"
+  },
+  {
+    "src": "img/gallery/068.webp",
+    "alt": "Glowing Prunrose lettering above a snowy town under an aurora",
+    "credit": "Shared by Ray_Is_Here",
+    "source": "Ray_Is_Here 3.png"
+  },
+  {
+    "src": "img/gallery/069.webp",
+    "alt": "An ornate purple and white Nether portal on a snowy mountain at night",
+    "credit": "Shared by Ray_Is_Here",
+    "source": "Ray_Is_Here 2.png"
+  },
+  {
+    "src": "img/gallery/070.webp",
+    "alt": "A clock tower in a snowy town at dusk with a glowing portal in the distance",
+    "credit": "Shared by Ray_Is_Here",
+    "source": "Ray_Is_Here.png"
+  },
+  {
+    "src": "img/gallery/071.webp",
+    "alt": "A hot air balloon and a flying bee build above fields of tulips",
+    "credit": "Shared by Grand Poobah",
+    "source": "Grand Poobah.png"
+  },
+  {
+    "src": "img/gallery/072.webp",
+    "alt": "A red candlelit hall with rows of seats seen from the lectern",
+    "credit": "Shared by Luna_the_great",
+    "source": "Luna_the_great 6.png"
+  },
+  {
+    "src": "img/gallery/073.webp",
+    "alt": "Three players sitting around a table in a small stone room",
+    "credit": "Shared by Luna_the_great",
+    "source": "Luna_the_great 5.png"
+  },
+  {
+    "src": "img/gallery/074.webp",
+    "alt": "Two armored players on a small floating platform between tall cliffs",
+    "credit": "Shared by Luna_the_great",
+    "source": "Luna_the_great 4.png"
+  },
+  {
+    "src": "img/gallery/075.webp",
+    "alt": "Two players in decorated armor standing on a stone plain",
+    "credit": "Shared by Luna_the_great",
+    "source": "Luna_the_great 3.png"
+  },
+  {
+    "src": "img/gallery/076.webp",
+    "alt": "Five players in suits posing in front of a red patterned wall",
+    "credit": "Shared by Luna_the_great",
+    "source": "Luna_the_great 2.png"
+  },
+  {
+    "src": "img/gallery/077.webp",
+    "alt": "A player standing in a room lit by green light",
+    "credit": "Shared by Raven",
+    "source": "Raven 6.png"
+  },
+  {
+    "src": "img/gallery/078.webp",
+    "alt": "Players gathered in a cozy burger restaurant",
+    "credit": "Shared by Raven",
+    "source": "Raven 5.png"
+  },
+  {
+    "src": "img/gallery/079.webp",
+    "alt": "A waterfront city and a tall lighthouse beside a calm sea",
+    "credit": "Shared by Adeon",
+    "source": "Adeon 1.png"
+  },
+  {
+    "src": "img/gallery/080.webp",
+    "alt": "Two players in front of a wooden cottage next to a blue beacon beam",
+    "credit": "Shared by Raven",
+    "source": "Raven 4.png"
+  },
+  {
+    "src": "img/gallery/081.webp",
+    "alt": "A waterfall running through a dark ravine below a cottage at sunset",
+    "credit": "Shared by Raven",
+    "source": "Raven 3.png"
+  },
+  {
+    "src": "img/gallery/082.webp",
+    "alt": "A red beacon beam in front of a cottage in a dark forest",
+    "credit": "Shared by Raven",
+    "source": "raven 2.png"
+  },
+  {
+    "src": "img/gallery/083.webp",
+    "alt": "A dark spruce forest at night with red and blue beacon beams",
+    "credit": "Shared by Raven",
+    "source": "raven1.png"
   }
 ];

@@ -1,306 +1,328 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wiki · Turtle SMP</title>
-  <meta name="description" content="Look up in-game commands, server features and world information for Turtle SMP.">
-  <link rel="canonical" href="https://web.turtle-smp.com/wiki/">
-  <link rel="icon" href="../img/logo.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=19">
-  <script src="../js/theme.js"></script>
-  <noscript><style>@media(max-width:850px){.nav{display:flex}.nav-toggle{display:none}}</style></noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki · Turtle SMP</title>
+<meta name="description" content="Look up in-game commands, server features and world information for Turtle SMP.">
+<link rel="canonical" href="https://web.turtle-smp.com/wiki/">
+<!-- layout:head -->
+<link rel="icon" href="../img/logo.webp">
+<meta property="og:site_name" content="Turtle SMP">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wiki · Turtle SMP">
+<meta property="og:description" content="Look up in-game commands, server features and world information for Turtle SMP.">
+<meta property="og:url" content="https://web.turtle-smp.com/wiki/">
+<meta property="og:image" content="https://web.turtle-smp.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2529">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=DM+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/styles.css?v=b0fc8690">
+<script src="../js/theme.js?v=b0fc8690"></script>
+<noscript><link rel="stylesheet" href="../css/noscript.css"></noscript>
+<!-- /layout:head -->
 </head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="../index.html"><img src="../img/logo.webp" alt=""><span>Turtle SMP<small>Vanilla survival</small></span></a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
-      <nav class="nav" id="nav" aria-label="Main navigation">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link" href="../rules/">Rules</a>
-        <a class="nav-link active" href="./" aria-current="page">Wiki</a>
-        <a class="nav-link" href="../stats/">Statistics</a>
-        <a class="nav-link" href="../shops/">Shop District</a>
-        <a class="nav-link nav-donate" href="../donate/">Donate</a>
-        <a class="nav-link nav-map" href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap <span class="external-arrow" aria-hidden="true">↗</span></a>
-        <a class="nav-link nav-join discord-link" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
-      </nav>
-      <div class="topbar-actions">
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
-        <a class="btn btn-primary discord-link" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
-      </div>
+<body data-page="wiki">
+<!-- layout:header -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../"><img src="../img/logo.webp" alt="" width="42" height="42"><span>Turtle SMP<small>Vanilla survival</small></span></a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a class="nav-link" data-page="home" href="../">Home</a>
+      <a class="nav-link" data-page="rules" href="../rules/">Rules</a>
+      <a class="nav-link" data-page="wiki" href="../wiki/" aria-current="page">Wiki</a>
+      <a class="nav-link" data-page="gallery" href="../gallery/">Gallery</a>
+      <a class="nav-link" data-page="stats" href="../stats/">Statistics</a>
+      <a class="nav-link" data-page="shops" href="../shops/">Shop District</a>
+      <a class="nav-link nav-donate" data-page="donate" href="../donate/">Donate</a>
+      <a class="nav-link" href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="nav-link nav-join" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+      <a class="btn btn-primary" href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Join Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-  </header>
+  </div>
+</header>
+<!-- /layout:header -->
 
-  <main class="wiki-main">
-    <div class="section-head">
-      <h1>Turtle SMP Wiki</h1>
-      <p class="lede">Look up in-game commands, server features, and supported mods.</p>
-    </div>
-    <div class="rules-layout">
-      <nav class="rules-index" aria-label="On this page">
-        <span class="rules-index-title">On this page</span>
-        <a href="#commands">Commands</a>
-        <a href="#group-chats">Group chats</a>
-        <a href="#server-features">Server features</a>
-        <a href="#datapacks-mods">Datapacks &amp; Mods</a>
-        <a href="#mod-rules">Mod rules</a>
-        <a href="#server-info">Server info</a>
-      </nav>
-      <div class="rules-content">
-        <section class="rules-section" id="commands">
-          <h2>Commands</h2>
-          <dl class="wiki-reference">
-            <div>
-              <dt id="invisible-item-frames"><code>/trigger if_invisible</code></dt>
-              <dd>Look at an item frame and run this command to make the frame invisible.</dd>
-            </div>
-            <div>
-              <dt id="phantom-toggle"><code>/phantomspawning false</code></dt>
-              <dd>Turn phantom spawning off for yourself.</dd>
-            </div>
-            <div>
-              <dt><code>/phantomspawning true</code></dt>
-              <dd>Turn phantom spawning back on for yourself.</dd>
-            </div>
-            <div>
-              <dt id="fsit"><code>/sit</code></dt>
-              <dd>Sit down where you are.</dd>
-            </div>
-            <div>
-              <dt><code>/crawl</code></dt>
-              <dd>Enter a crawling position.</dd>
-            </div>
-            <div>
-              <dt><code>/veto sleep</code></dt>
-              <dd>Vote to keep the current or next night when sleep vetoes are enabled.</dd>
-            </div>
-            <div>
-              <dt><code>/veto sleep cancel</code></dt>
-              <dd>Withdraw your sleep veto.</dd>
-            </div>
-            <div>
-              <dt><code>/veto sleep list</code></dt>
-              <dd>See who has an active veto and the current sleep requirement.</dd>
-            </div>
-            <div>
-              <dt><code>/ledger inspect</code> or <code>/lg i</code></dt>
-              <dd>Toggle Ledger's inspection mode. Left-click a block to see its logged history. Right-click a face to inspect the adjacent block on that side. If you find something suspicious, contact staff and avoid confronting other players directly. <a href="https://github.com/QuiltServerTools/Ledger/blob/master/docs/commands/inspect.md">Ledger inspect documentation</a></dd>
-            </div>
-            <div>
-              <dt><code>/servercore status</code></dt>
-              <dd>See the server's current view distance and simulation distance.</dd>
-            </div>
-          </dl>
-        </section>
+<main class="wiki-main">
+  <div class="page-head">
+    <h1>Turtle SMP Wiki</h1>
+    <p>Look up in-game commands, server features, and supported mods.</p>
+  </div>
+  <div class="rules-layout">
+    <nav class="rules-index" aria-label="On this page">
+      <span class="rules-index-title">On this page</span>
+      <a href="#commands">Commands</a>
+      <a href="#group-chats">Group chats</a>
+      <a href="#server-features">Server features</a>
+      <a href="#datapacks-mods">Datapacks &amp; Mods</a>
+      <a href="#mod-rules">Mod rules</a>
+      <a href="#server-info">Server info</a>
+    </nav>
+    <div class="rules-content">
+      <section class="rules-section" id="commands">
+        <h2>Commands</h2>
+        <dl class="wiki-reference">
+          <div>
+            <dt id="invisible-item-frames"><code>/trigger if_invisible</code></dt>
+            <dd>Look at an item frame and run this command to make the frame invisible.</dd>
+          </div>
+          <div>
+            <dt id="phantom-toggle"><code>/phantomspawning false</code></dt>
+            <dd>Turn phantom spawning off for yourself.</dd>
+          </div>
+          <div>
+            <dt><code>/phantomspawning true</code></dt>
+            <dd>Turn phantom spawning back on for yourself.</dd>
+          </div>
+          <div>
+            <dt id="fsit"><code>/sit</code></dt>
+            <dd>Sit down where you are.</dd>
+          </div>
+          <div>
+            <dt><code>/crawl</code></dt>
+            <dd>Enter a crawling position.</dd>
+          </div>
+          <div>
+            <dt><code>/veto sleep</code></dt>
+            <dd>Vote to keep the current or next night when sleep vetoes are enabled.</dd>
+          </div>
+          <div>
+            <dt><code>/veto sleep cancel</code></dt>
+            <dd>Withdraw your sleep veto.</dd>
+          </div>
+          <div>
+            <dt><code>/veto sleep list</code></dt>
+            <dd>See who has an active veto and the current sleep requirement.</dd>
+          </div>
+          <div>
+            <dt><code>/ledger inspect</code> or <code>/lg i</code></dt>
+            <dd>Toggle Ledger's inspection mode. Left-click a block to see its logged history. Right-click a face to inspect the adjacent block on that side. If you find something suspicious, contact staff and avoid confronting other players directly. <a href="https://github.com/QuiltServerTools/Ledger/blob/master/docs/commands/inspect.md">Ledger inspect documentation</a></dd>
+          </div>
+          <div>
+            <dt><code>/servercore status</code></dt>
+            <dd>See the server's current view distance and simulation distance.</dd>
+          </div>
+        </dl>
+      </section>
 
-        <section class="rules-section" id="group-chats">
-          <h2>Group chats</h2>
-          <p>GroupChat works with the vanilla client. Use <code>/gc</code> or <code>/groupchat</code> in Minecraft chat.</p>
-          <dl class="wiki-reference">
-            <div>
-              <dt><code>/gc create &lt;name&gt;</code></dt>
-              <dd>Create a group and become its owner.</dd>
-            </div>
-            <div>
-              <dt><code>/gc invite &lt;group&gt; &lt;player&gt;</code></dt>
-              <dd>Invite a player to a group you own or co-own.</dd>
-            </div>
-            <div>
-              <dt><code>/gc accept &lt;group&gt;</code></dt>
-              <dd>Accept an invitation. You can also click Accept in the chat message.</dd>
-            </div>
-            <div>
-              <dt><code>/gc &lt;group&gt; &lt;message&gt;</code></dt>
-              <dd>Send a message to the group's online members.</dd>
-            </div>
-            <div>
-              <dt><code>/gc list</code></dt>
-              <dd>See your groups and pending invitations.</dd>
-            </div>
-          </dl>
-          <a href="https://github.com/DUzzL/Groupchats#commands">See all GroupChat commands</a>
-        </section>
+      <section class="rules-section" id="group-chats">
+        <h2>Group chats</h2>
+        <p>GroupChat works with the vanilla client. Use <code>/gc</code> or <code>/groupchat</code> in Minecraft chat.</p>
+        <dl class="wiki-reference">
+          <div>
+            <dt><code>/gc create &lt;name&gt;</code></dt>
+            <dd>Create a group and become its owner.</dd>
+          </div>
+          <div>
+            <dt><code>/gc invite &lt;group&gt; &lt;player&gt;</code></dt>
+            <dd>Invite a player to a group you own or co-own.</dd>
+          </div>
+          <div>
+            <dt><code>/gc accept &lt;group&gt;</code></dt>
+            <dd>Accept an invitation. You can also click Accept in the chat message.</dd>
+          </div>
+          <div>
+            <dt><code>/gc &lt;group&gt; &lt;message&gt;</code></dt>
+            <dd>Send a message to the group's online members.</dd>
+          </div>
+          <div>
+            <dt><code>/gc list</code></dt>
+            <dd>See your groups and pending invitations.</dd>
+          </div>
+        </dl>
+        <a href="https://github.com/DUzzL/Groupchats#commands">See all GroupChat commands</a>
+      </section>
 
-        <section class="rules-section" id="server-features">
-          <h2>Server features</h2>
-          <dl class="wiki-reference">
-            <div>
-              <dt>Multiplayer sleep</dt>
-              <dd>AdaptiveSleepy can raise the sleep requirement during an Overworld thunderstorm or an active sleep veto. If both conditions apply, the higher setting wins. Vetoes expire the next morning. <a href="https://github.com/DUzzL/AdaptiveSleepy">AdaptiveSleepy documentation</a></dd>
-            </div>
-            <div>
-              <dt>Dynamic view and simulation distance</dt>
-              <dd>ServerCore adjusts both distances based on server performance. View distance controls how far away the server sends chunks. Simulation distance controls how far away it runs gameplay updates. <a href="https://github.com/Wesley1808/ServerCore#commands">ServerCore documentation</a></dd>
-            </div>
-            <div>
-              <dt id="afk-display">AFK display</dt>
-              <dd>Your name turns grey after five minutes of inactivity. The number in the tab list counts active minutes played and excludes AFK time.</dd>
-            </div>
-            <div>
-              <dt>Fire tick</dt>
-              <dd>Fire tick is off, so fire stays where it was lit and keeps burning until a player puts it out.</dd>
-            </div>
-            <div>
-              <dt>Don't melt my snowy builds!</dt>
-              <dd>Protects snow around builds from melting near light sources. The mod runs on the server and works with the vanilla client. <a href="https://modrinth.com/mod/dmmsb">Snow protection documentation</a></dd>
-            </div>
-            <div>
-              <dt>Syncmatica</dt>
-              <dd>Share Litematica schematics and their placements with other players. To use it, install Syncmatica, Litematica, MaLiLib and Fabric API on your Fabric client. Browse shared placements in the Litematica menu and open them in the matching dimension. <a href="https://modrinth.com/mod/syncmatica">Syncmatica documentation</a></dd>
-            </div>
-            <div>
-              <dt id="voice-chat">Voice chat</dt>
-              <dd>Install the optional <a href="https://modrinth.com/plugin/simple-voice-chat">Simple Voice Chat</a> mod to talk to other players in-game.</dd>
-            </div>
-          </dl>
-        </section>
+      <section class="rules-section" id="server-features">
+        <h2>Server features</h2>
+        <dl class="wiki-reference">
+          <div>
+            <dt>Multiplayer sleep</dt>
+            <dd>AdaptiveSleepy can raise the sleep requirement during an Overworld thunderstorm or an active sleep veto. If both conditions apply, the higher setting wins. Vetoes expire the next morning. <a href="https://github.com/DUzzL/AdaptiveSleepy">AdaptiveSleepy documentation</a></dd>
+          </div>
+          <div>
+            <dt>Dynamic view and simulation distance</dt>
+            <dd>ServerCore adjusts both distances based on server performance. View distance controls how far away the server sends chunks. Simulation distance controls how far away it runs gameplay updates. <a href="https://github.com/Wesley1808/ServerCore#commands">ServerCore documentation</a></dd>
+          </div>
+          <div>
+            <dt id="afk-display">AFK display</dt>
+            <dd>Your name turns grey after five minutes of inactivity. The number in the tab list counts active minutes played and excludes AFK time.</dd>
+          </div>
+          <div>
+            <dt>Fire tick</dt>
+            <dd>Fire tick is off, so fire stays where it was lit and keeps burning until a player puts it out.</dd>
+          </div>
+          <div>
+            <dt>Don't melt my snowy builds!</dt>
+            <dd>Protects snow around builds from melting near light sources. The mod runs on the server and works with the vanilla client. <a href="https://modrinth.com/mod/dmmsb">Snow protection documentation</a></dd>
+          </div>
+          <div>
+            <dt>Syncmatica</dt>
+            <dd>Share Litematica schematics and their placements with other players. To use it, install Syncmatica, Litematica, MaLiLib and Fabric API on your Fabric client. Browse shared placements in the Litematica menu and open them in the matching dimension. <a href="https://modrinth.com/mod/syncmatica">Syncmatica documentation</a></dd>
+          </div>
+          <div>
+            <dt id="voice-chat">Voice chat</dt>
+            <dd>Install the optional <a href="https://modrinth.com/plugin/simple-voice-chat">Simple Voice Chat</a> mod to talk to other players in-game.</dd>
+          </div>
+        </dl>
+      </section>
 
-        <section class="rules-section" id="datapacks-mods">
-          <h2>Datapacks &amp; Mods</h2>
-          <p class="lede">Turtle SMP runs on Fabric and supports the vanilla client. The server uses datapacks and mods to improve gameplay and performance.</p>
+      <section class="rules-section" id="datapacks-mods">
+        <h2>Datapacks &amp; Mods</h2>
+        <p>Turtle SMP runs on Fabric and supports the vanilla client. The server uses datapacks and mods to improve gameplay and performance.</p>
 
-          <h3>Vanilla Tweaks</h3>
-          <ul class="mods-grid">
-            <li><strong><a href="#afk-display">AFK Display</a></strong></li>
-            <li><strong>Anti Enderman Grief</strong><span>Endermen can't pick up blocks.</span></li>
-            <li><strong>Anti Ender Dragon Grief</strong><span>Ender dragons won't destroy blocks.</span></li>
-            <li><strong>Customizable Armor Statues</strong><span>Pose armor stands for decoration.</span></li>
-            <li><strong>Mini Blocks</strong><span>Get mini versions of blocks.</span></li>
-            <li><strong>More Mob Heads</strong><span>Mobs have a chance to drop their heads.</span></li>
-            <li><strong>Player Head Drops</strong><span>Players drop their heads when killed by another player.</span></li>
-            <li><strong>Silence Mobs</strong><span>Name a mob <code>silence_me</code> with a name tag to silence it.</span></li>
-            <li><strong><a href="#invisible-item-frames">Invisible Item Frames</a></strong></li>
-            <li><strong><a href="#phantom-toggle">Phantom Toggle</a></strong><span>Works with the vanilla client.</span></li>
+        <h3>Vanilla Tweaks</h3>
+        <ul class="mods-grid">
+          <li><strong><a href="#afk-display">AFK Display</a></strong></li>
+          <li><strong>Anti Enderman Grief</strong><span>Endermen can't pick up blocks.</span></li>
+          <li><strong>Anti Ender Dragon Grief</strong><span>Ender dragons won't destroy blocks.</span></li>
+          <li><strong>Customizable Armor Statues</strong><span>Pose armor stands for decoration.</span></li>
+          <li><strong>Mini Blocks</strong><span>Get mini versions of blocks.</span></li>
+          <li><strong>More Mob Heads</strong><span>Mobs have a chance to drop their heads.</span></li>
+          <li><strong>Player Head Drops</strong><span>Players drop their heads when killed by another player.</span></li>
+          <li><strong>Silence Mobs</strong><span>Name a mob <code>silence_me</code> with a name tag to silence it.</span></li>
+          <li><strong><a href="#invisible-item-frames">Invisible Item Frames</a></strong></li>
+          <li><strong><a href="#phantom-toggle">Phantom Toggle</a></strong><span>Works with the vanilla client.</span></li>
+        </ul>
+
+        <h3>Server-supported mods</h3>
+        <ul class="mods-grid">
+          <li><strong><a href="#voice-chat">Simple Voice Chat</a></strong></li>
+          <li><strong>Armor-Poser</strong><span>More efficient client-side alternative to Armor Statues.</span></li>
+          <li><strong>Servux</strong><span>Lets players use MiniHUD features.</span></li>
+          <li><strong><a href="https://modrinth.com/mod/jade">Jade</a></strong><span>Install Jade on your client to see an overlay with details about the block or entity you’re looking at.</span></li>
+          <li><strong><a href="#fsit">Fsit</a></strong><span>Sit and crawl with commands.</span></li>
+        </ul>
+        <a class="wiki-mod-policy" href="#mod-rules">See which client mods are allowed</a>
+      </section>
+
+      <section class="rules-section" id="mod-rules">
+        <h2>Mod rules</h2>
+
+        <div class="wiki-mod-group">
+          <h3>Recommended</h3>
+          <ul>
+            <li><strong>Simple Voice Chat</strong></li>
+            <li><strong>Armor Poser</strong></li>
+            <li><strong>Vivecraft</strong></li>
           </ul>
+        </div>
 
-          <h3 class="h3-spaced">Server-supported mods</h3>
-          <ul class="mods-grid">
-            <li><strong><a href="#voice-chat">Simple Voice Chat</a></strong></li>
-            <li><strong>Armor-Poser</strong><span>More efficient client-side alternative to Armor Statues.</span></li>
-            <li><strong>Servux</strong><span>Lets players use MiniHUD features.</span></li>
-            <li><strong><a href="https://modrinth.com/mod/jade">Jade</a></strong><span>Install Jade on your client to see an overlay with details about the block or entity you’re looking at.</span></li>
-            <li><strong><a href="#fsit">Fsit</a></strong><span>Sit and crawl with commands.</span></li>
+        <div class="wiki-mod-group">
+          <h3>Allowed</h3>
+          <ul>
+            <li><strong>Performance mods</strong> such as <strong>Sodium</strong> and <strong>OptiFine</strong></li>
+            <li><strong>Mods related to these performance mods</strong></li>
+            <li><strong>Fullbright</strong> and <strong>zoom mods</strong></li>
+            <li><strong>Map and minimap mods</strong></li>
+            <li><strong>Freecam</strong>. <strong>Never use it to scan caves for diamonds.</strong></li>
+            <li><strong>Autoclickers</strong></li>
+            <li><strong>Tweakeroo</strong>. <strong>Never use it to lag the server.</strong></li>
+            <li><strong>MiniHUD</strong>. The server supports it.</li>
+            <li><strong>Very Basic Macros</strong></li>
+            <li><strong>Distant Horizons</strong>. Server-side support would require too much storage.</li>
+            <li><strong>Litematica</strong> features that still require you to <strong>click to place each block</strong></li>
           </ul>
-          <a class="wiki-mod-policy" href="#mod-rules">See which client mods are allowed</a>
-        </section>
+        </div>
 
-        <section class="rules-section" id="mod-rules">
-          <h2>Mod rules</h2>
+        <div class="wiki-mod-group wiki-mod-group-restricted">
+          <h3>Prohibited</h3>
+          <ul>
+            <li><strong>Hacked clients</strong></li>
+            <li>Mods like <strong>Baritone</strong></li>
+            <li><strong>X-ray mods or texture packs</strong></li>
+            <li><strong>Litematica Printer</strong></li>
+            <li><strong>Auto Reconnect</strong> mods without the required <strong>kick and ban exclusions</strong> below</li>
+            <li>Using <strong>Tweakeroo</strong> to <strong>speed up mining</strong></li>
+          </ul>
+          <h4>Required Auto Reconnect settings</h4>
+          <p>In <strong>Conditions</strong>, set the type to <strong>Negative</strong> and add both keys to prevent automatic reconnects after kicks and bans.</p>
+          <ul>
+            <li><code>multiplayer.disconnect.kicked</code></li>
+            <li><code>multiplayer.disconnect.banned</code></li>
+          </ul>
+          <details class="wiki-mod-screenshot">
+            <summary>Show settings screenshot</summary>
+            <a href="../img/auto-reconnect-settings.png"><img src="../img/auto-reconnect-settings.png" width="2048" height="1151" loading="lazy" alt="Auto Reconnect Conditions screen with Negative type and the kicked and banned condition keys."></a>
+          </details>
+        </div>
 
-          <div class="wiki-mod-group">
-            <h3>Recommended</h3>
-            <ul>
-              <li><strong>Simple Voice Chat</strong></li>
-              <li><strong>Armor Poser</strong></li>
-              <li><strong>Vivecraft</strong></li>
-            </ul>
+        <p>Unsure whether a mod is allowed? Ask an admin directly or open a ticket on Discord. Trying to bypass these rules will get you banned.</p>
+        <p>Rules may change.</p>
+      </section>
+
+      <section class="rules-section" id="server-info">
+        <h2>Server info</h2>
+        <dl class="wiki-server-grid">
+          <div>
+            <dt>Java Edition address</dt>
+            <dd><code>turtle-smp.com</code></dd>
           </div>
-
-          <div class="wiki-mod-group">
-            <h3>Allowed</h3>
-            <ul>
-              <li><strong>Performance mods</strong> such as <strong>Sodium</strong> and <strong>OptiFine</strong></li>
-              <li><strong>Mods related to these performance mods</strong></li>
-              <li><strong>Fullbright</strong> and <strong>zoom mods</strong></li>
-              <li><strong>Map and minimap mods</strong></li>
-              <li><strong>Freecam</strong>. <strong>Never use it to scan caves for diamonds.</strong></li>
-              <li><strong>Autoclickers</strong></li>
-              <li><strong>Tweakeroo</strong>. <strong>Never use it to lag the server.</strong></li>
-              <li><strong>MiniHUD</strong>. The server supports it.</li>
-              <li><strong>Very Basic Macros</strong></li>
-              <li><strong>Distant Horizons</strong>. Server-side support would require too much storage.</li>
-              <li><strong>Litematica</strong> features that still require you to <strong>click to place each block</strong></li>
-            </ul>
+          <div>
+            <dt>Access</dt>
+            <dd>Whitelist, 18 and over</dd>
           </div>
-
-          <div class="wiki-mod-group wiki-mod-group-restricted">
-            <h3>Prohibited</h3>
-            <ul>
-              <li><strong>Hacked clients</strong></li>
-              <li>Mods like <strong>Baritone</strong></li>
-              <li><strong>X-ray mods or texture packs</strong></li>
-              <li><strong>Litematica Printer</strong></li>
-              <li><strong>Auto Reconnect</strong> mods without the required <strong>kick and ban exclusions</strong> below</li>
-              <li>Using <strong>Tweakeroo</strong> to <strong>speed up mining</strong></li>
-            </ul>
-            <h4>Required Auto Reconnect settings</h4>
-            <p>In <strong>Conditions</strong>, set the type to <strong>Negative</strong> and add both keys to prevent automatic reconnects after kicks and bans.</p>
-            <ul>
-              <li><code>multiplayer.disconnect.kicked</code></li>
-              <li><code>multiplayer.disconnect.banned</code></li>
-            </ul>
-            <details class="wiki-mod-screenshot">
-              <summary>Show settings screenshot</summary>
-              <a href="../img/auto-reconnect-settings.png"><img src="../img/auto-reconnect-settings.png" width="2048" height="1151" loading="lazy" alt="Auto Reconnect Conditions screen with Negative type and the kicked and banned condition keys."></a>
-            </details>
+          <div>
+            <dt>Nether hub</dt>
+            <dd><code>X 0, Y 115, Z 0</code></dd>
           </div>
-
-          <p>Unsure whether a mod is allowed? Ask an admin directly or open a ticket on Discord. Trying to bypass these rules will get you banned.</p>
-          <p class="lede">Rules may change.</p>
-        </section>
-
-        <section class="rules-section" id="server-info">
-          <h2>Server info</h2>
-          <dl class="wiki-server-grid">
-            <div>
-              <dt>Java Edition address</dt>
-              <dd><code>turtle-smp.com</code></dd>
-            </div>
-            <div>
-              <dt>Nether hub</dt>
-              <dd><code>X 0, Y 115, Z 0</code></dd>
-            </div>
-            <div>
-              <dt>Server restarts</dt>
-              <dd>Daily</dd>
-            </div>
-            <div>
-              <dt>World seed</dt>
-              <dd><code>-5511857538949116865</code></dd>
-            </div>
-            <div>
-              <dt>World map</dt>
-              <dd><a href="https://map.turtle-smp.com">Open Bluemap</a></dd>
-            </div>
-          </dl>
-        </section>
-      </div>
+          <div>
+            <dt>Server restarts</dt>
+            <dd>Daily</dd>
+          </div>
+          <div>
+            <dt>World seed</dt>
+            <dd><code>-5511857538949116865</code></dd>
+          </div>
+          <div>
+            <dt>World map</dt>
+            <dd><a href="https://map.turtle-smp.com">Open Bluemap</a></dd>
+          </div>
+        </dl>
+      </section>
     </div>
+  </div>
 
-    <section class="vote-section" aria-labelledby="vote-title">
-      <h2 id="vote-title">Help us grow</h2>
-      <p>Vote for Turtle SMP on your favourite server list. Voting is optional and has no in-game rewards.</p>
-      <div class="vote-actions">
-        <a href="https://findmcserver.com/server/turtlesmp" target="_blank" rel="noopener">Find MC Server <span aria-hidden="true">↗</span></a>
-        <a href="https://minecraft-server-list.com/server/510169/" target="_blank" rel="noopener">Minecraft Server List <span aria-hidden="true">↗</span></a>
-        <a href="https://minecraft-mp.com/server-s340890" target="_blank" rel="noopener">Minecraft MP <span aria-hidden="true">↗</span></a>
-        <a href="https://www.planetminecraft.com/server/xapros-smp-6644646/" target="_blank" rel="noopener">Planet Minecraft <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
+<!-- layout:vote -->
+<section class="vote-section" aria-labelledby="vote-title">
+  <h2 id="vote-title">Help us grow</h2>
+  <p>Vote for Turtle SMP on your favourite server list. Voting is optional and has no in-game rewards.</p>
+  <div class="vote-actions">
+    <a href="https://findmcserver.com/server/turtlesmp" target="_blank" rel="noopener">Find MC Server<span class="visually-hidden"> (opens in a new tab)</span></a>
+    <a href="https://minecraft-server-list.com/server/510169/" target="_blank" rel="noopener">Minecraft Server List<span class="visually-hidden"> (opens in a new tab)</span></a>
+    <a href="https://minecraft-mp.com/server-s340890" target="_blank" rel="noopener">Minecraft MP<span class="visually-hidden"> (opens in a new tab)</span></a>
+    <a href="https://www.planetminecraft.com/server/xapros-smp-6644646/" target="_blank" rel="noopener">Planet Minecraft<span class="visually-hidden"> (opens in a new tab)</span></a>
+  </div>
+</section>
+<!-- /layout:vote -->
+</main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <div><p>Not affiliated with Mojang AB or Microsoft.</p></div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../rules/">Rules</a>
-        <a href="./" aria-current="page">Wiki</a>
-        <a href="../stats/">Statistics</a>
-        <a href="../shops/">Shop District</a>
-        <a href="../donate/">Donate</a>
-        <a href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap <span class="external-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener" class="discord-link">Discord <span class="external-arrow" aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="../js/config.js"></script>
-  <script src="../js/nav.js"></script>
-  <script src="../js/rules-navigation.js"></script>
+<!-- layout:footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>Not affiliated with Mojang AB or Microsoft.</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="../rules/">Rules</a>
+      <a href="../wiki/">Wiki</a>
+      <a href="../gallery/">Gallery</a>
+      <a href="../stats/">Statistics</a>
+      <a href="../shops/">Shop District</a>
+      <a href="../donate/">Donate</a>
+      <a href="https://map.turtle-smp.com" target="_blank" rel="noopener">Bluemap<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a href="https://discord.gg/xs5PDwnJxw" target="_blank" rel="noopener">Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </nav>
+  </div>
+</footer>
+<script src="../js/nav.js?v=b0fc8690"></script>
+<!-- /layout:footer -->
+<script src="../js/rules-navigation.js?v=b0fc8690"></script>
 </body>
 </html>

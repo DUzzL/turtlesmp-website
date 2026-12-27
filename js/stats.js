@@ -1,24 +1,16 @@
 (function () {
   'use strict';
 
-  // ── Configuration ───────────────────────────────────────────────────
-  // The stats endpoint exposed by the Stats Exporter mod (fronted by a
-  // reverse proxy / Cloudflare Tunnel as an HTTPS subdomain). Change this
-  // single constant if the endpoint moves.
+  // Served by the Stats Exporter mod, which rebuilds its data every 10 minutes.
   const STATS_ENDPOINT = 'https://api.turtle-smp.com/api/stats';
+  const REFRESH_MS = 10 * 60 * 1000;
+  const PAGE_SIZE = 100;
 
-  // How often to re-fetch data client-side, in minutes. Aligned with the
-  // mod's default cache interval (10 minutes).
-  const REFRESH_INTERVAL_MINUTES = 10;
-
-  // Assumption: hc_playTimeShow is stored in minutes.
-  const MINUTES_PER_HOUR = 60;
-
-  // ── DOM references ─────────────────────────────────────────────────
   const searchInput = document.getElementById('stats-search');
-  const sortHeaders = document.querySelectorAll('#stats-table th.sortable[data-sort]');
+  const sortButtons = document.querySelectorAll('#stats-table [data-sort]');
   const body = document.getElementById('stats-body');
   const empty = document.getElementById('stats-empty');
+  const more = document.getElementById('stats-more');
   const loading = document.getElementById('stats-loading');
   const errorEl = document.getElementById('stats-error');
   const tableWrap = document.getElementById('stats-table-wrap');
@@ -29,203 +21,146 @@
   const statAdvancements = document.getElementById('stat-advancements');
   const statPlaytime = document.getElementById('stat-playtime');
 
-  if (!body) return;
-
-  // ── State ──────────────────────────────────────────────────────────
   let players = [];
+  let ranks = new Map();
   let sortKey = 'hc_playTimeShow';
-  let sortDir = 'desc'; // 'asc' or 'desc'
+  let sortDir = 'desc';
+  let visible = PAGE_SIZE;
   let fetching = false;
+  let lastFetch = 0;
 
-  // ── Helpers ────────────────────────────────────────────────────────
+  const number = value => Number(value) || 0;
+  const format = value => number(value).toLocaleString('en');
 
-  /** Escape a string for safe insertion into HTML. */
   function escape(s) {
     return String(s).replace(/[&<>"']/g, c => ({
       '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
     }[c]));
   }
 
-  /**
-   * Format a raw play-time value (assumed minutes) into a human-readable
-   * "Xh Ym" string. Falls back to a raw value if it looks non-numeric.
-   */
-  function formatPlayTime(raw) {
-    const totalMinutes = Number(raw);
-    if (!Number.isFinite(totalMinutes) || totalMinutes < 0) return escape(raw);
-    const hours = Math.floor(totalMinutes / MINUTES_PER_HOUR);
-    const minutes = Math.floor(totalMinutes % MINUTES_PER_HOUR);
-    if (hours > 0) {
-      return hours + 'h ' + minutes + 'm';
-    }
-    if (minutes > 0) {
-      return minutes + 'm';
-    }
-    return '0m';
+  /** Format minutes as "1,234h 5m". */
+  function formatPlayTime(value) {
+    const total = Math.max(0, Math.floor(number(value)));
+    const hours = Math.floor(total / 60);
+    return (hours ? format(hours) + 'h ' : '') + (total % 60) + 'm';
   }
 
-  /** Format an ISO timestamp into a friendly "last updated" string. */
   function formatUpdated(iso) {
-    if (!iso) return '';
-    try {
-      const d = new Date(iso);
-      if (Number.isNaN(d.getTime())) return '';
-      return 'Updated ' + d.toLocaleString(undefined, {
-        dateStyle: 'medium', timeStyle: 'short'
-      });
-    } catch (e) {
-      return '';
-    }
+    const date = new Date(iso || NaN);
+    if (Number.isNaN(date.getTime())) return '';
+    return 'Updated ' + date.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
   }
 
-  /** Compare two values for sorting, with direction awareness. */
   function compare(a, b) {
-    let cmp;
-    if (sortKey === 'name') {
-      cmp = String(a.name).localeCompare(String(b.name), undefined, { sensitivity: 'base' });
-    } else {
-      cmp = (Number(a[sortKey]) || 0) - (Number(b[sortKey]) || 0);
-    }
-    return sortDir === 'asc' ? cmp : -cmp;
+    const result = sortKey === 'name'
+      ? String(a.name).localeCompare(String(b.name), 'en', { sensitivity: 'base' })
+      : number(a[sortKey]) - number(b[sortKey]);
+    return sortDir === 'asc' ? result : -result;
   }
 
-  // ── Rendering ──────────────────────────────────────────────────────
+  /** Rank all players, so that searching or reversing the order does not change anyone's rank. */
+  function updateRanks() {
+    const key = sortKey === 'name' ? 'hc_playTimeShow' : sortKey;
+    const ordered = [...players].sort((a, b) => number(b[key]) - number(a[key]));
+    ranks = new Map();
+    ordered.forEach((player, index) => {
+      const previous = ordered[index - 1];
+      const tied = previous && number(previous[key]) === number(player[key]);
+      ranks.set(player, tied ? ranks.get(previous) : index + 1);
+    });
+  }
 
   function render() {
-    const q = searchInput.value.trim().toLowerCase();
-    const filtered = players.filter(p =>
-      !q || String(p.name).toLowerCase().includes(q)
-    );
-    filtered.sort(compare);
+    const query = searchInput.value.trim().toLowerCase();
+    const filtered = players
+      .filter(player => !query || String(player.name).toLowerCase().includes(query))
+      .sort(compare);
 
-    body.innerHTML = '';
-    if (!filtered.length) {
-      empty.style.display = 'block';
-      resultsCount.innerHTML = '<strong>0</strong> players';
-      return;
-    }
-    empty.style.display = 'none';
+    body.innerHTML = filtered.slice(0, visible).map(player => `
+      <tr>
+        <td>${format(ranks.get(player))}</td>
+        <td><img class="player-head" src="https://crafthead.net/helm/${encodeURIComponent(player.name)}/64" alt="" loading="lazy" width="32" height="32">${escape(player.name)}</td>
+        <td>${format(player.bac_advancements)}</td>
+        <td>${formatPlayTime(player.hc_playTimeShow)}</td>
+      </tr>`).join('');
 
-    resultsCount.innerHTML = '<strong>' + filtered.length + '</strong> player' +
-      (filtered.length === 1 ? '' : 's') +
-      (players.length !== filtered.length ? ' of ' + players.length : '');
-
-    const frag = document.createDocumentFragment();
-    filtered.forEach((p, i) => {
-      const tr = document.createElement('tr');
-      tr.innerHTML =
-        '<td class="col-rank">' + (i + 1) + '</td>' +
-        '<td class="col-player">' +
-          '<img class="player-head" src="https://mc-heads.net/avatar/' + encodeURIComponent(p.name) + '/64" alt="" loading="lazy" width="32" height="32">' +
-          '<span class="player-name">' + escape(p.name) + '</span>' +
-        '</td>' +
-        '<td class="col-advancements num">' + escape(p.bac_advancements) + '</td>' +
-        '<td class="col-playtime num">' + escape(formatPlayTime(p.hc_playTimeShow)) + '</td>';
-      frag.appendChild(tr);
-    });
-    body.appendChild(frag);
+    empty.hidden = filtered.length > 0;
+    more.hidden = filtered.length <= visible;
+    resultsCount.innerHTML = `<strong>${format(filtered.length)}</strong> player${filtered.length === 1 ? '' : 's'}` +
+      (filtered.length === players.length ? '' : ` of ${format(players.length)}`);
   }
 
-  /** Update the top summary cards from the full (unfiltered) player list. */
   function renderSummary() {
-    if (!statPlayers) return;
-    if (!players.length) {
-      statPlayers.textContent = '–';
-      statAdvancements.textContent = '–';
-      statPlaytime.textContent = '–';
-      return;
-    }
-    const totalAdvancements = players.reduce((sum, p) => sum + (Number(p.bac_advancements) || 0), 0);
-    const totalMinutes = players.reduce((sum, p) => sum + (Number(p.hc_playTimeShow) || 0), 0);
-    statPlayers.textContent = players.length.toLocaleString();
-    statAdvancements.textContent = totalAdvancements.toLocaleString();
-    statPlaytime.textContent = formatPlayTime(totalMinutes);
+    const sum = key => players.reduce((total, player) => total + number(player[key]), 0);
+    statPlayers.textContent = format(players.length);
+    statAdvancements.textContent = format(sum('bac_advancements'));
+    statPlaytime.textContent = format(Math.floor(sum('hc_playTimeShow') / 60)) + 'h';
   }
 
-  // ── Data fetching ───────────────────────────────────────────────────
+  function updateSortUI() {
+    sortButtons.forEach(button => {
+      const active = button.dataset.sort === sortKey;
+      const header = button.closest('th');
+      if (active) header.setAttribute('aria-sort', sortDir === 'asc' ? 'ascending' : 'descending');
+      else header.removeAttribute('aria-sort');
+      button.querySelector('.sort-arrow').textContent = active ? (sortDir === 'asc' ? '↑' : '↓') : '';
+    });
+  }
 
   async function fetchStats() {
     if (fetching) return;
     fetching = true;
-    loading.style.display = 'block';
-    errorEl.hidden = true;
-    tableWrap.hidden = true;
-    empty.style.display = 'none';
-    searchInput.disabled = true;
-    retryButton.disabled = true;
+    // Later refreshes run in the background and leave the table on screen.
+    const initial = !players.length;
+    if (initial) {
+      loading.hidden = false;
+      errorEl.hidden = true;
+      searchInput.disabled = true;
+    }
     try {
-      const r = await fetch(STATS_ENDPOINT, { cache: 'no-store' });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      const data = await r.json();
-      players = Array.isArray(data.players) ? data.players : [];
-      loading.style.display = 'none';
-      tableWrap.hidden = false;
-      searchInput.disabled = false;
+      const response = await fetch(STATS_ENDPOINT, { cache: 'no-store' });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const data = await response.json();
+      if (!Array.isArray(data.players)) throw new Error('Unexpected response');
+      players = data.players;
       updatedEl.textContent = formatUpdated(data.lastUpdated);
+      updateRanks();
       renderSummary();
       render();
-    } catch (e) {
-      loading.style.display = 'none';
-      players = [];
-      body.innerHTML = '';
-      resultsCount.innerHTML = '';
-      updatedEl.textContent = '';
-      renderSummary();
-      errorEl.hidden = false;
-      // eslint-disable-next-line no-console
-      console.warn('[stats] fetch failed:', e);
+      tableWrap.hidden = false;
+      searchInput.disabled = false;
+    } catch (error) {
+      console.warn('[stats] fetch failed:', error);
+      if (initial) {
+        errorEl.hidden = false;
+        [statPlayers, statAdvancements, statPlaytime].forEach(el => { el.textContent = '–'; });
+      }
     } finally {
+      loading.hidden = true;
+      lastFetch = Date.now();
       fetching = false;
-      retryButton.disabled = false;
     }
   }
 
-  // ── Event wiring ───────────────────────────────────────────────────
+  function refreshIfStale() {
+    if (!document.hidden && Date.now() - lastFetch >= REFRESH_MS) fetchStats();
+  }
 
   retryButton.addEventListener('click', fetchStats);
-
-  if (searchInput) {
-    searchInput.addEventListener('input', render);
-  }
-
-  function handleSortClick(key) {
-    if (key === sortKey) {
-      // Same column clicked — toggle direction.
-      sortDir = sortDir === 'asc' ? 'desc' : 'asc';
-    } else {
-      sortKey = key;
-      // Default direction: asc for name, desc for numeric metrics.
-      sortDir = (key === 'name') ? 'asc' : 'desc';
-    }
+  searchInput.addEventListener('input', () => { visible = PAGE_SIZE; render(); });
+  more.addEventListener('click', () => { visible += PAGE_SIZE; render(); });
+  sortButtons.forEach(button => button.addEventListener('click', () => {
+    const key = button.dataset.sort;
+    if (key === sortKey) sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+    else { sortKey = key; sortDir = key === 'name' ? 'asc' : 'desc'; }
+    visible = PAGE_SIZE;
     updateSortUI();
+    updateRanks();
     render();
-  }
+  }));
+  setInterval(refreshIfStale, 60 * 1000);
+  document.addEventListener('visibilitychange', refreshIfStale);
 
-  sortHeaders.forEach(th => {
-    th.setAttribute('tabindex', '0');
-    th.addEventListener('click', () => handleSortClick(th.getAttribute('data-sort')));
-    th.addEventListener('keydown', event => {
-      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); th.click(); }
-    });
-  });
-
-  /** Sync the sortable header UI (active state + arrow) with current state. */
-  function updateSortUI() {
-    sortHeaders.forEach(th => {
-      const isActive = th.getAttribute('data-sort') === sortKey;
-      th.classList.toggle('active', isActive);
-      const arrow = th.querySelector('.sort-arrow');
-      if (arrow) arrow.textContent = isActive ? (sortDir === 'asc' ? '↑' : '↓') : '';
-    });
-  }
-
-  // ── Init ───────────────────────────────────────────────────────────
   updateSortUI();
   fetchStats();
-  // Periodically re-fetch to reflect updated stats without a page reload.
-  setInterval(fetchStats, REFRESH_INTERVAL_MINUTES * 60 * 1000);
-  // Re-fetch when the tab becomes visible again.
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) fetchStats();
-  });
 })();

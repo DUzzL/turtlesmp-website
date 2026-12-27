@@ -1,14 +1,19 @@
-(function () {
-  const SHOPS = window.SHOPS || [];
-
+(async function () {
   const searchInput = document.getElementById('shop-search');
   const tagFilters = document.getElementById('tag-filters');
   const shopGrid = document.getElementById('shop-grid');
   const shopEmpty = document.getElementById('shop-empty');
   const resultsCount = document.getElementById('results-count');
 
-  if (!searchInput || !shopGrid) return;
+  try {
+    await window.loadTurtleData('shops-data.js');
+  } catch (error) {
+    resultsCount.textContent = 'The shop list could not be loaded. Please reload the page.';
+    return;
+  }
 
+  const SHOPS = window.SHOPS;
+  const tagName = tag => tag.replace(/-/g, ' ');
   const allTags = [...new Set(SHOPS.flatMap(s => s.tags))].sort();
   const activeTags = new Set();
 
@@ -16,15 +21,11 @@
     const chip = document.createElement('button');
     chip.type = 'button';
     chip.className = 'tag-chip';
-    chip.textContent = tag;
+    chip.textContent = tagName(tag);
+    chip.setAttribute('aria-pressed', 'false');
     chip.addEventListener('click', () => {
-      if (activeTags.has(tag)) {
-        activeTags.delete(tag);
-        chip.classList.remove('active');
-      } else {
-        activeTags.add(tag);
-        chip.classList.add('active');
-      }
+      if (!activeTags.delete(tag)) activeTags.add(tag);
+      chip.setAttribute('aria-pressed', String(activeTags.has(tag)));
       render();
     });
     tagFilters.appendChild(chip);
@@ -38,9 +39,9 @@
 
   function highlight(text, q) {
     if (!q) return escape(text);
-    const safe = escape(text);
+    // Split before escaping, so a search for "amp" cannot match inside "&amp;".
     const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-    return safe.replace(re, '<mark>$1</mark>');
+    return String(text).split(re).map((part, i) => i % 2 ? `<mark>${escape(part)}</mark>` : escape(part)).join('');
   }
 
   function matches(shop, q) {
@@ -48,7 +49,7 @@
     const ql = q.toLowerCase();
     return shop.name.toLowerCase().includes(ql)
         || shop.owner.toLowerCase().includes(ql)
-        || shop.tags.some(t => t.toLowerCase().includes(ql))
+        || shop.tags.some(t => t.includes(ql) || tagName(t).includes(ql))
         || shop.items.some(i => i.toLowerCase().includes(ql));
   }
 
@@ -101,11 +102,11 @@
 
     shopGrid.innerHTML = '';
     if (!filtered.length) {
-      shopEmpty.style.display = 'block';
+      shopEmpty.hidden = false;
       resultsCount.innerHTML = '<strong>0</strong> shops';
       return;
     }
-    shopEmpty.style.display = 'none';
+    shopEmpty.hidden = true;
 
     const specCount = filtered.filter(s => s.type === 'specialized').length;
     const genCount = filtered.filter(s => s.type === 'general').length;
@@ -114,7 +115,7 @@
 
     filtered.forEach((s, index) => {
       const card = document.createElement('div');
-      card.className = 'shop-card ' + s.type;
+      card.className = 'shop-card';
 
       const matched = q ? s.items.filter(i => i.toLowerCase().includes(ql)) : [];
       const remaining = q ? s.items.filter(i => !i.toLowerCase().includes(ql)) : s.items;
@@ -123,12 +124,12 @@
       card.innerHTML = `
         <div class="shop-head">
           <div class="shop-name">${highlight(s.name, q)}</div>
-          <div class="shop-badge ${s.type === 'specialized' ? 'badge-spec' : 'badge-gen'}">${s.type ? escape(s.type) : 'Type not specified'}</div>
+          <div class="shop-badge">${s.type ? escape(s.type) : 'Type not specified'}</div>
         </div>
         <div class="shop-meta">
-          <div class="row"><span class="key">Owner</span><span class="owner">${highlight(s.owner, q)}</span></div>
+          <div class="row"><span class="key">Owner</span><span>${highlight(s.owner, q)}</span></div>
           <div class="row"><span class="key">At</span><span>${s.location.trim() ? escape(s.location) : 'Not specified'}</span></div>
-          <div class="row"><span class="key">Tags</span><div class="shop-tags">${s.tags.map(t => `<span class="shop-tag">${highlight(t, q)}</span>`).join('')}</div></div>
+          <div class="row"><span class="key">Tags</span><div class="shop-tags">${s.tags.map(t => `<span class="shop-tag">${highlight(tagName(t), q)}</span>`).join('')}</div></div>
         </div>
         <div class="shop-items">
           <button type="button" class="shop-items-toggle" aria-expanded="false" aria-controls="${offersId}">

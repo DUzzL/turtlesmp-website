@@ -662,8 +662,6 @@ window.SHOPS = [
 			"Nether Gold Ore: 2D for 16",
 			"Nether Quartz Ore: 3D for 32",
 			"Redstone Ore: 6D for 32",
-			"BUYING: Gold Ore: 2D for 16",
-			"BUYING: Deepslate Gold Ore: 2D for 16",
 		],
 	},
 	{

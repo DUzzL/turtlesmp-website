@@ -850,7 +850,6 @@ window.SHOPS = [
 		],
 	},
 	{
-<<<<<<< Updated upstream
 		name: "Fossils and Fuels",
 		owner: "Prius___",
 		type: "general",
@@ -874,8 +873,6 @@ window.SHOPS = [
 		],
 	},
 	{
-=======
->>>>>>> Stashed changes
 		name: "Scorched Oasis",
 		owner: "LilaAmanita",
 		type: "specialized",
@@ -1411,28 +1408,5 @@ window.SHOPS = [
 		location: "193, 7",
 		tags: ["building-blocks"],
 		items: ["Every color: 2D for 1 stack"],
-	},
-	{
-		name: "Fossils and Fuels",
-		owner: "Prius___, Skyline3499, FaDeAcE",
-		type: "general",
-		location: "-81, 73",
-		tags: ["building-blocks", "mob-drops", "nature", "valuables"],
-		items: [
-			"Beacon Kit: 20D for 1",
-			"Blaze Rods: 3D for 1 Stack",
-			"Bone Blocks: 2D for 1 Stack",
-			"Bone Blocks: 50D for 1 Shulker",
-			"Bone Meal: 1D for 3 Stacks",
-			"Bone Meal: 16D for 1 Shulker",
-			"Coal Blocks: 1D for 1 Stack",
-			"Kelp Blocks: 2D for 1 Stack",
-			"Kelp Blocks: 32D for 1 Shulker",
-			"Moss Blocks: 1D for 2 Stacks",
-			"Moss Blocks: 16D for 1 Shulker",
-			"Wither Skulls: 6D for 3",
-			"Wood (All Types): 2D for 1 Stack",
-			"Wood (All Types): 20D for 1 Shulker",
-		],
 	},
 ];
